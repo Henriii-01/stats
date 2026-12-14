@@ -134,19 +134,19 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #00B4AB; 
-  width: 42.009%;
+  width: 42.004%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 21.610%;
+  width: 21.607%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 9.183%;
+  width: 9.181%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 5.322%;
+  width: 5.321%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 4.143%;
+  width: 4.156%;
 " class="progress-item"></span><span style="
   background-color: #012456; 
   width: 3.753%;
@@ -218,7 +218,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Dart</span>
-  <span class="percent">42.01%</span>
+  <span class="percent">42.00%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -282,7 +282,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C#</span>
-  <span class="percent">4.14%</span>
+  <span class="percent">4.16%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
